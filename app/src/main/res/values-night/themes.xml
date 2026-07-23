@@ -1,0 +1,20 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Mercedes-Benz Luxury Dark Theme (night) -->
+    <style name="Theme.FinalProject" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">#C9A84C</item>
+        <item name="colorPrimaryVariant">#07070F</item>
+        <item name="colorOnPrimary">#07070F</item>
+        <item name="colorSecondary">#B0B0C8</item>
+        <item name="colorSecondaryVariant">#1C1D2A</item>
+        <item name="colorOnSecondary">#FFFFFF</item>
+        <item name="android:colorBackground">#07070F</item>
+        <item name="android:statusBarColor">#07070F</item>
+        <item name="android:navigationBarColor">#07070F</item>
+        <item name="android:windowLightStatusBar" tools:targetApi="m">false</item>
+        <item name="colorSurface">#151620</item>
+        <item name="colorOnSurface">#FFFFFF</item>
+        <item name="colorError">#E85555</item>
+        <item name="colorControlActivated">#C9A84C</item>
+        <item name="colorControlNormal">#252535</item>
+    </style>
+</resources>

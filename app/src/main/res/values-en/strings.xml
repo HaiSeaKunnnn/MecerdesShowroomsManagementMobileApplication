@@ -1,0 +1,174 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Mercedes Showroom</string>
+    <string name="title_home">Cars</string>
+    <string name="title_dashboard">Dashboard</string>
+    <string name="title_notifications">Orders</string>
+    <string name="title_customers">Customers</string>
+    <string name="title_employees">Employees</string>
+    <string name="title_reviews">Reviews</string>
+    <string name="thuong_hieu">Mercedes-Benz</string>
+    <string name="subtitle">Luxury Cars Experience</string>
+    <string name="register_title">REGISTER ACCOUNT</string>
+    <string name="dang_nhap">Login</string>
+    <string name="hint_username">Username</string>
+    <string name="hint_password">Password</string>
+    <string name="remember_me">Remember me</string>
+    <string name="forgot_password">Forgot password?</string>
+    <string name="no_account">Do not have an account?</string>
+    <string name="register_link">Register</string>
+    <string name="brand_name">MERCEDES-BENZ</string>
+    <string name="login_section_label">SIGN IN</string>
+    <string name="language_en">EN</string>
+    <string name="language_vi">VI</string>
+    <string name="logging_in">Signing in...</string>
+    <string name="error_fill_credentials">Please enter username and password</string>
+    <string name="error_invalid_credentials">Invalid username or password</string>
+    <string name="error_connection">Cannot connect to server</string>
+    <string name="lang_en_full">🇺🇸 EN</string>
+    <string name="lang_vi_full">🇻🇳 VI</string>
+    <string name="logo_desc">Mercedes Logo</string>
+
+    <!-- Dashboard stats -->
+    <string name="header_dashboard">System Statistics</string>
+    <string name="btn_logout">Logout</string>
+    <string name="stat_showrooms">Showrooms</string>
+    <string name="stat_cars_available">Cars Available</string>
+    <string name="stat_customers">Customers</string>
+    <string name="stat_employees">Employees</string>
+    <string name="stat_revenue_month">Revenue This Month</string>
+    <string name="stat_total_orders">Total Orders</string>
+    <string name="stat_pending_orders">Processing</string>
+
+    <!-- Greetings -->
+    <string name="greeting_format">Hello, %s</string>
+    <string name="greeting_morning">Good morning, CEO</string>
+    <string name="greeting_afternoon">Good afternoon, CEO</string>
+    <string name="greeting_evening">Good evening, CEO</string>
+
+    <!-- Fragment headers -->
+    <string name="header_home">Car List</string>
+    <string name="header_orders">Orders</string>
+    <string name="header_reviews">Reviews &amp; Feedback</string>
+
+    <!-- Search hints -->
+    <string name="hint_search_customer">🔍  Search by name, phone, email...</string>
+    <string name="hint_search_car">🔍  Search car model...</string>
+
+    <!-- Empty states -->
+    <string name="empty_customers">No customers found</string>
+    <string name="empty_employees">No employees found</string>
+    <string name="empty_cars">No cars found</string>
+    <string name="empty_orders">No orders found</string>
+    <string name="empty_reviews">No reviews found</string>
+
+    <!-- Customer detail -->
+    <string name="section_purchase_history">PURCHASE HISTORY</string>
+    <string name="empty_no_orders">Customer has no orders</string>
+
+    <!-- Review detail -->
+    <string name="header_review_detail">Review Detail</string>
+    <string name="back_btn_desc">Go back</string>
+    <string name="verified_badge">✓ Verified</string>
+    <string name="section_review_label">REVIEW</string>
+    <string name="section_customer_label">CUSTOMER</string>
+    <string name="section_car_order_label">CAR &amp; ORDER</string>
+    <string name="label_full_name">Full name:</string>
+    <string name="label_phone">Phone:</string>
+    <string name="label_email">Email:</string>
+    <string name="label_car_model">Car model:</string>
+    <string name="label_showroom">Showroom:</string>
+    <string name="label_order_code">Order code:</string>
+    <string name="label_order_date">Purchase date:</string>
+    <string name="label_salesperson">Sales staff:</string>
+
+    <!-- Dashboard activity -->
+    <string name="dashboard_brand_line">MERCEDES-BENZ VIETNAM</string>
+    <string name="dashboard_title">Dashboard</string>
+    <string name="dashboard_subtitle">For Executive Management</string>
+    <string name="dashboard_sample_date">Monday, 23/06/2026</string>
+    <string name="dashboard_showroom">Showroom</string>
+    <string name="dashboard_employees">Employees</string>
+    <string name="dashboard_target">Target</string>
+    <string name="dashboard_kpi_title">Key Performance Indicators</string>
+    <string name="dashboard_month_2026">June 2026</string>
+    <string name="dashboard_revenue">Revenue</string>
+    <string name="dashboard_monthly_unit">VND / month</string>
+    <string name="dashboard_vs_previous_month">vs previous month</string>
+    <string name="dashboard_sold">Cars Sold</string>
+    <string name="dashboard_cars_per_month">cars / month</string>
+    <string name="dashboard_stock">Cars In Stock</string>
+    <string name="dashboard_available_now">cars available now</string>
+    <string name="dashboard_satisfaction">Customer Satisfaction</string>
+    <string name="dashboard_customer_points">customer score</string>
+    <string name="dashboard_pending">PENDING CONSULTATIONS</string>
+    <string name="dashboard_pending_action">Needs action</string>
+    <string name="dashboard_charts_title">Analytics Charts</string>
+    <string name="dashboard_revenue_chart_title">Monthly Revenue</string>
+    <string name="dashboard_year_2026">Year 2026</string>
+    <string name="dashboard_bar_chart">Bar Chart</string>
+    <string name="dashboard_revenue_chart_caption">Monthly revenue bar chart</string>
+    <string name="dashboard_chart_library_caption">Integrated with MPAndroidChart</string>
+    <string name="dashboard_legend_revenue">Revenue</string>
+    <string name="dashboard_legend_sales">Cars sold</string>
+    <string name="dashboard_distribution_title">Car Model Distribution</string>
+    <string name="dashboard_pie_chart">Pie Chart</string>
+    <string name="dashboard_distribution_caption">Car model pie chart</string>
+    <string name="dashboard_model_c_class">C-Class</string>
+    <string name="dashboard_model_e_class">E-Class</string>
+    <string name="dashboard_model_gle">GLE</string>
+    <string name="dashboard_model_s_class">S-Class</string>
+
+    <!-- Spinner labels -->
+    <string name="filter_all_status">All statuses</string>
+    <string name="filter_all_showrooms">All showrooms</string>
+    <string name="filter_all_dept">All departments</string>
+    <string name="filter_all_stars">All stars</string>
+    <string name="status_available">Available</string>
+    <string name="status_reserved">Reserved</string>
+    <string name="status_sold">Sold</string>
+    <string name="status_service">Maintenance</string>
+    <string name="order_status_pending">Pending</string>
+    <string name="order_status_confirmed">Confirmed</string>
+    <string name="order_status_processing">Processing</string>
+    <string name="order_status_delivered">Delivered</string>
+    <string name="order_status_cancelled">Cancelled</string>
+    <string name="order_status_wait">Awaiting confirmation</string>
+    <string name="dept_sales">Sales</string>
+    <string name="dept_service">Service</string>
+    <string name="dept_admin">Administration</string>
+    <string name="dept_finance">Finance</string>
+    <string name="dept_marketing">Marketing</string>
+    <string name="sort_newest">Newest</string>
+    <string name="sort_oldest">Oldest</string>
+    <string name="sort_rating_high">Highest rating</string>
+    <string name="sort_rating_low">Lowest rating</string>
+
+    <!-- Item detail labels -->
+    <string name="label_color">Color: </string>
+    <string name="label_advisor">Advisor: </string>
+    <string name="label_order_date_prefix">Order date: </string>
+    <string name="label_review_date_prefix">Review date: </string>
+    <string name="no_comment">(No comment)</string>
+    <string name="loading">Loading...</string>
+    <string name="error_load_failed">Cannot load list</string>
+    <string name="error_load_order">Could not load order information</string>
+    <string name="error_connection_short">Connection error</string>
+    <string name="error_connection_prefix">Connection error: </string>
+
+    <!-- Dashboard monthly chart -->
+    <string name="chart_monthly_revenue_title">Monthly Revenue Chart</string>
+    <string name="chart_scope_all">All showrooms</string>
+    <string name="chart_scope_showroom">Your showroom only</string>
+    <string name="chart_no_data">No monthly revenue data yet</string>
+    <string name="chart_bar_format">%1$s • %2$s</string>
+    <string name="chart_pick_month">Pick month</string>
+    <string name="chart_pick_month_year">Choose month and year</string>
+    <string name="chart_previous_year">Previous year</string>
+    <string name="chart_next_year">Next year</string>
+    <string name="chart_selected_month_default">Current month</string>
+    <string name="chart_selected_month_value">%1$s %2$d</string>
+    <string name="currency_vnd_suffix">₫</string>
+    <string name="predict_next_default">AI next-month prediction: --</string>
+    <string name="predict_next_value">AI prediction for %1$s: %2$s</string>
+</resources>

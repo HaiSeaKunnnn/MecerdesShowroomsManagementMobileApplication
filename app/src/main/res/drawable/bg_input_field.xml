@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Outer black border (slightly larger) -->
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="#000000" />
+            <corners android:radius="12dp" />
+        </shape>
+    </item>
+
+    <!-- Inner white rounded background with subtle inner stroke -->
+    <item android:left="2dp" android:top="2dp" android:right="2dp" android:bottom="2dp">
+        <shape android:shape="rectangle">
+            <solid android:color="#FFFFFF" />
+            <stroke android:width="1dp" android:color="#E5E7EB" />
+            <corners android:radius="10dp" />
+        </shape>
+    </item>
+
+    <!-- Right-side icon removed to avoid crashes when resource is missing.
+         Add an ImageView next to the Spinner in the layout to show an icon instead. -->
+
+</layer-list>
+

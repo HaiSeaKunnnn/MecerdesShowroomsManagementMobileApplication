@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Bottom-to-top scrim: opaque at bottom, transparent at top -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android">
+    <gradient
+        android:type="linear"
+        android:angle="90"
+        android:startColor="#F007070F"
+        android:centerColor="#7007070F"
+        android:endColor="#0007070F" />
+</shape>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Cho phép HTTP cleartext tới backend (chỉ trong môi trường dev) -->
+<network-security-config>
+    <!-- Emulator: 10.0.2.2 = localhost của máy host -->
+    <domain-config cleartextTrafficPermitted="true">
+        <domain includeSubdomains="false">10.0.2.2</domain>
+    </domain-config>
+    <!-- Real device cùng mạng Wi-Fi với máy tính -->
+    <domain-config cleartextTrafficPermitted="true">
+        <domain includeSubdomains="false">192.168.100.221</domain>
+    </domain-config>
+</network-security-config>

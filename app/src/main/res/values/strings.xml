@@ -1,0 +1,175 @@
+<resources>
+    <string name="app_name">Mercedes Showroom</string>
+    <string name="title_home">Xe</string>
+    <string name="title_dashboard">Thống kê</string>
+    <string name="title_notifications">Đơn hàng</string>
+    <string name="title_customers">Khách hàng</string>
+    <string name="title_employees">Nhân viên</string>
+    <string name="title_reviews">Đánh giá</string>
+    <string name="thuong_hieu">Mercedes-Benz</string>
+    <string name="subtitle">Luxury Cars Experience</string>
+    <string name="register_title">ĐĂNG KÝ TÀI KHOẢN</string>
+    <string name="dang_nhap">Đăng nhập</string>
+    <string name="hint_username">Tên đăng nhập</string>
+    <string name="hint_password">Mật khẩu</string>
+    <string name="remember_me">Ghi nhớ tôi</string>
+    <string name="forgot_password">Quên mật khẩu?</string>
+    <string name="no_account">Chưa có tài khoản? </string>
+    <string name="register_link">Đăng ký</string>
+    <string name="brand_name">MERCEDES-BENZ</string>
+    <string name="login_section_label">ĐĂNG NHẬP</string>
+    <string name="logging_in">Đang đăng nhập...</string>
+    <string name="error_fill_credentials">Vui lòng nhập tên đăng nhập và mật khẩu</string>
+    <string name="error_invalid_credentials">Tên đăng nhập hoặc mật khẩu không đúng</string>
+    <string name="error_connection">Không thể kết nối server</string>
+    <string name="language_en">EN</string>
+    <string name="language_vi">VI</string>
+    <string name="lang_en_full">🇺🇸 EN</string>
+    <string name="lang_vi_full">🇻🇳 VI</string>
+    <string name="logo_desc">Mercedes Logo</string>
+
+    <!-- Dashboard stats -->
+    <string name="header_dashboard">Thống kê hệ thống</string>
+    <string name="btn_logout">Đăng xuất</string>
+    <string name="stat_showrooms">Showroom</string>
+    <string name="stat_cars_available">Xe hiện có</string>
+    <string name="stat_customers">Khách hàng</string>
+    <string name="stat_employees">Nhân viên</string>
+    <string name="stat_revenue_month">Doanh thu tháng này</string>
+    <string name="stat_total_orders">Tổng đơn hàng</string>
+    <string name="stat_pending_orders">Đang xử lý</string>
+
+    <!-- Greetings -->
+    <string name="greeting_format">Xin chào, %s</string>
+    <string name="greeting_morning">Chào buổi sáng, CEO</string>
+    <string name="greeting_afternoon">Chào buổi chiều, CEO</string>
+    <string name="greeting_evening">Chào buổi tối, CEO</string>
+
+    <!-- Fragment headers -->
+    <string name="header_home">Danh sách Xe</string>
+    <string name="header_orders">Đơn hàng</string>
+    <string name="header_reviews">Đánh giá &amp; Phản hồi</string>
+
+    <!-- Search hints -->
+    <string name="hint_search_customer">🔍  Tìm theo tên, SĐT, email...</string>
+    <string name="hint_search_car">🔍  Tìm dòng xe...</string>
+
+    <!-- Empty states -->
+    <string name="empty_customers">Không tìm thấy khách hàng nào</string>
+    <string name="empty_employees">Không tìm thấy nhân viên nào</string>
+    <string name="empty_cars">Không tìm thấy xe nào</string>
+    <string name="empty_orders">Không có đơn hàng nào</string>
+    <string name="empty_reviews">Không có đánh giá nào</string>
+
+    <!-- Customer detail -->
+    <string name="section_purchase_history">LỊCH SỬ MUA XE</string>
+    <string name="empty_no_orders">Khách hàng chưa có đơn hàng</string>
+
+    <!-- Review detail -->
+    <string name="header_review_detail">Chi tiết đánh giá</string>
+    <string name="back_btn_desc">Quay lại</string>
+    <string name="verified_badge">✓ Đã xác minh</string>
+    <string name="section_review_label">ĐÁNH GIÁ</string>
+    <string name="section_customer_label">KHÁCH HÀNG</string>
+    <string name="section_car_order_label">XE &amp; ĐƠN HÀNG</string>
+    <string name="label_full_name">Họ tên:</string>
+    <string name="label_phone">Số điện thoại:</string>
+    <string name="label_email">Email:</string>
+    <string name="label_car_model">Loại xe:</string>
+    <string name="label_showroom">Showroom:</string>
+    <string name="label_order_code">Mã đơn hàng:</string>
+    <string name="label_order_date">Ngày mua:</string>
+    <string name="label_salesperson">Nhân viên bán:</string>
+
+    <!-- Spinner labels -->
+    <string name="filter_all_status">Tất cả trạng thái</string>
+    <string name="filter_all_showrooms">Tất cả showroom</string>
+    <string name="filter_all_dept">Tất cả bộ phận</string>
+    <string name="filter_all_stars">Tất cả sao</string>
+    <string name="status_available">Có sẵn</string>
+    <string name="status_reserved">Đã đặt</string>
+    <string name="status_sold">Đã bán</string>
+    <string name="status_service">Bảo dưỡng</string>
+    <string name="order_status_pending">Chờ xử lý</string>
+    <string name="order_status_confirmed">Đã xác nhận</string>
+    <string name="order_status_processing">Đang xử lý</string>
+    <string name="order_status_delivered">Đã giao</string>
+    <string name="order_status_cancelled">Đã hủy</string>
+    <string name="order_status_wait">Chờ xác nhận</string>
+    <string name="dept_sales">Kinh doanh</string>
+    <string name="dept_service">Dịch vụ</string>
+    <string name="dept_admin">Hành chính</string>
+    <string name="dept_finance">Tài chính</string>
+    <string name="dept_marketing">Marketing</string>
+    <string name="sort_newest">Mới nhất</string>
+    <string name="sort_oldest">Cũ nhất</string>
+    <string name="sort_rating_high">Sao cao nhất</string>
+    <string name="sort_rating_low">Sao thấp nhất</string>
+
+    <!-- Item detail labels -->
+    <string name="label_color">Màu: </string>
+    <string name="label_advisor">Tư vấn: </string>
+    <string name="label_order_date_prefix">Ngày đặt: </string>
+    <string name="label_review_date_prefix">Ngày đánh giá: </string>
+    <string name="no_comment">(Không có bình luận)</string>
+    <string name="loading">Đang tải...</string>
+    <string name="error_load_failed">Không thể tải danh sách</string>
+    <string name="error_load_order">Không tải được thông tin đơn hàng</string>
+    <string name="error_connection_short">Lỗi kết nối</string>
+    <string name="error_connection_prefix">Lỗi kết nối: </string>
+
+    <!-- Dashboard activity -->
+    <string name="dashboard_brand_line">MERCEDES-BENZ VIỆT NAM</string>
+    <string name="dashboard_title">Bảng Điều Khiển</string>
+    <string name="dashboard_subtitle">Dành Cho Giám Đốc Điều Hành</string>
+    <string name="dashboard_sample_date">Thứ Hai, 23/06/2026</string>
+    <string name="dashboard_showroom">Showroom</string>
+    <string name="dashboard_employees">Nhân Viên</string>
+    <string name="dashboard_target">Mục Tiêu</string>
+    <string name="dashboard_kpi_title">Chỉ Số Hiệu Suất Chính</string>
+    <string name="dashboard_month_2026">Tháng 6, 2026</string>
+    <string name="dashboard_revenue">Doanh Thu</string>
+    <string name="dashboard_monthly_unit">VNĐ / tháng</string>
+    <string name="dashboard_vs_previous_month">vs tháng trước</string>
+    <string name="dashboard_sold">Xe Đã Bán</string>
+    <string name="dashboard_cars_per_month">xe / tháng</string>
+    <string name="dashboard_stock">Xe Trong Kho</string>
+    <string name="dashboard_available_now">xe hiện có</string>
+    <string name="dashboard_satisfaction">Hài Lòng KH</string>
+    <string name="dashboard_customer_points">điểm khách hàng</string>
+    <string name="dashboard_pending">TƯ VẤN ĐANG CHỜ XỬ LÝ</string>
+    <string name="dashboard_pending_action">Cần xử lý</string>
+    <string name="dashboard_charts_title">Biểu Đồ Phân Tích</string>
+    <string name="dashboard_revenue_chart_title">Doanh Thu Theo Tháng</string>
+    <string name="dashboard_year_2026">Năm 2026</string>
+    <string name="dashboard_bar_chart">Bar Chart</string>
+    <string name="dashboard_revenue_chart_caption">Biểu đồ cột doanh thu tháng</string>
+    <string name="dashboard_chart_library_caption">Tích hợp thư viện MPAndroidChart</string>
+    <string name="dashboard_legend_revenue">Doanh thu</string>
+    <string name="dashboard_legend_sales">Số xe bán</string>
+    <string name="dashboard_distribution_title">Phân Bổ Dòng Xe</string>
+    <string name="dashboard_pie_chart">Pie Chart</string>
+    <string name="dashboard_distribution_caption">Biểu đồ tròn phân bổ dòng xe</string>
+    <string name="dashboard_model_c_class">C-Class</string>
+    <string name="dashboard_model_e_class">E-Class</string>
+    <string name="dashboard_model_gle">GLE</string>
+    <string name="dashboard_model_s_class">S-Class</string>
+
+    <!-- Dashboard monthly chart -->
+    <string name="chart_monthly_revenue_title">Biểu đồ doanh thu theo tháng</string>
+    <string name="chart_scope_all">Toàn hệ thống</string>
+    <string name="chart_scope_showroom">Showroom của bạn</string>
+    <string name="chart_no_data">Chưa có dữ liệu doanh thu theo tháng</string>
+    <string name="chart_bar_format">%1$s • %2$s</string>
+    <string name="chart_pick_month">Chọn tháng</string>
+    <string name="chart_pick_month_year">Chọn tháng và năm</string>
+    <string name="chart_previous_year">Năm trước</string>
+    <string name="chart_next_year">Năm sau</string>
+    <string name="chart_selected_month_default">Tháng hiện tại</string>
+    <string name="chart_selected_month_value">Tháng %1$s %2$d</string>
+    <string name="currency_vnd_suffix">₫</string>
+    <string name="predict_next_default">AI dự đoán tháng kế tiếp: --</string>
+    <string name="predict_next_value">AI dự đoán %1$s: %2$s</string>
+    <string name="btn_call_desc">Gọi điện</string>
+    <string name="btn_view_customer_desc">Xem thông tin khách</string>
+</resources>

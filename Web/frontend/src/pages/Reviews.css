@@ -1,0 +1,211 @@
+/* Reviews.css */
+
+/* ── Stats bar ──────────────────────────────────────────────── */
+.reviews-stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 16px;
+  margin-bottom: 4px;
+}
+
+.stat-card {
+  background: #fff;
+  border-radius: 12px;
+  padding: 20px 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  box-shadow: 0 1px 4px rgba(0,0,0,.08);
+  border-left: 4px solid var(--mercedes-accent, #c8a04a);
+}
+
+.stat-card.stat-avg    { border-left-color: #f59e0b; }
+.stat-card.stat-total  { border-left-color: #3b82f6; }
+.stat-card.stat-verify { border-left-color: #10b981; }
+.stat-card.stat-help   { border-left-color: #8b5cf6; }
+
+.stat-value {
+  font-size: 28px;
+  font-weight: 700;
+  color: #111827;
+  line-height: 1;
+}
+
+.stat-label {
+  font-size: 12px;
+  color: #6b7280;
+  text-transform: uppercase;
+  letter-spacing: .5px;
+}
+
+/* ── Distribution bar ───────────────────────────────────────── */
+.rating-dist {
+  background: #fff;
+  border-radius: 12px;
+  padding: 20px 24px;
+  box-shadow: 0 1px 4px rgba(0,0,0,.08);
+  margin-bottom: 4px;
+}
+
+.rating-dist h4 {
+  margin: 0 0 14px;
+  font-size: 14px;
+  color: #374151;
+  font-weight: 600;
+}
+
+.dist-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 8px;
+  font-size: 13px;
+}
+
+.dist-stars { width: 28px; color: #f59e0b; font-weight: 700; text-align: right; }
+
+.dist-bar-wrap {
+  flex: 1;
+  background: #f3f4f6;
+  border-radius: 6px;
+  height: 10px;
+  overflow: hidden;
+}
+
+.dist-bar-fill {
+  height: 100%;
+  border-radius: 6px;
+  background: linear-gradient(90deg, #f59e0b, #fcd34d);
+  transition: width .4s ease;
+}
+
+.dist-count { width: 32px; color: #6b7280; text-align: right; }
+
+/* ── Review cards ───────────────────────────────────────────── */
+.reviews-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+  gap: 16px;
+}
+
+.review-card {
+  background: #fff;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 1px 4px rgba(0,0,0,.08);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  transition: box-shadow .2s;
+}
+
+.review-card:hover { box-shadow: 0 4px 14px rgba(0,0,0,.12); }
+
+.review-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 8px;
+}
+
+.reviewer-info { flex: 1; }
+
+.reviewer-name {
+  font-weight: 600;
+  font-size: 14px;
+  color: #111827;
+}
+
+.reviewer-car {
+  font-size: 12px;
+  color: #6b7280;
+  margin-top: 2px;
+}
+
+.star-row {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.stars {
+  color: #f59e0b;
+  font-size: 16px;
+  letter-spacing: 1px;
+}
+
+.stars-empty { color: #d1d5db; }
+
+.rating-num {
+  font-size: 13px;
+  font-weight: 700;
+  color: #374151;
+}
+
+.review-comment {
+  font-size: 13.5px;
+  color: #374151;
+  line-height: 1.6;
+}
+
+.review-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.tag-chip {
+  padding: 3px 10px;
+  background: #f3f4f6;
+  border-radius: 20px;
+  font-size: 11px;
+  color: #4b5563;
+}
+
+.review-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 11.5px;
+  color: #9ca3af;
+  border-top: 1px solid #f3f4f6;
+  padding-top: 8px;
+  margin-top: 2px;
+}
+
+.verified-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  color: #10b981;
+  font-weight: 600;
+  font-size: 11px;
+}
+
+.helpful-count { color: #9ca3af; }
+
+/* ── Pagination ─────────────────────────────────────────────── */
+.pagination {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 0;
+}
+
+.page-btn {
+  padding: 6px 14px;
+  border: 1.5px solid #e5e7eb;
+  border-radius: 8px;
+  background: #fff;
+  font-size: 13px;
+  cursor: pointer;
+  color: #374151;
+  transition: all .15s;
+}
+
+.page-btn:hover:not(:disabled)  { border-color: #c8a04a; color: #c8a04a; }
+.page-btn.active                 { background: #c8a04a; color: #fff; border-color: #c8a04a; }
+.page-btn:disabled               { opacity: .4; cursor: not-allowed; }
+
+.page-info { font-size: 13px; color: #6b7280; }

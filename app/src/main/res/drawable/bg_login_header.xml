@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Full-screen dark backdrop for login header area -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android">
+    <gradient
+        android:type="linear"
+        android:angle="270"
+        android:startColor="#CC07070F"
+        android:centerColor="#A00A0E1A"
+        android:endColor="#FF07070F" />
+</shape>

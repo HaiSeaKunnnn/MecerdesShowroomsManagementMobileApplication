@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+
+    <!-- Circle Background -->
+    <path
+        android:fillColor="@color/mercedes_silver"
+        android:pathData="M60,10 C31.7,10 10,31.7 10,60 C10,88.3 31.7,110 60,110 C88.3,110 110,88.3 110,60 C110,31.7 88.3,10 60,10 Z" />
+
+    <!-- Inner Circle -->
+    <path
+        android:strokeColor="@color/white"
+        android:strokeWidth="3"
+        android:fillColor="@color/transparent"
+        android:pathData="M60,15 C35,15 15,35 15,60 C15,85 35,105 60,105 C85,105 105,85 105,60 C105,35 85,15 60,15 Z" />
+
+    <!-- Mercedes Star Points - Top -->
+    <path
+        android:fillColor="@color/white"
+        android:pathData="M60,25 L63,45 L43,45 Z" />
+
+    <!-- Mercedes Star Points - Bottom Left -->
+    <path
+        android:fillColor="@color/white"
+        android:pathData="M42,70 L30,55 L48,40 Z" />
+
+    <!-- Mercedes Star Points - Bottom Right -->
+    <path
+        android:fillColor="@color/white"
+        android:pathData="M78,70 L90,55 L72,40 Z" />
+
+    <!-- Center Circle -->
+    <path
+        android:fillColor="@color/white"
+        android:pathData="M60,55 C65,55 69,59 69,64 C69,69 65,73 60,73 C55,73 51,69 51,64 C51,59 55,55 60,55 Z" />
+
+</vector>

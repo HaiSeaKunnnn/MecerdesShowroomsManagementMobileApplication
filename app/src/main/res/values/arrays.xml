@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Car status spinner -->
+    <string-array name="status_labels">
+        <item>@string/filter_all_status</item>
+        <item>@string/status_available</item>
+        <item>@string/status_reserved</item>
+        <item>@string/status_sold</item>
+        <item>@string/status_service</item>
+    </string-array>
+
+    <!-- Order status spinner -->
+    <string-array name="order_status_labels">
+        <item>@string/filter_all_status</item>
+        <item>@string/order_status_wait</item>
+        <item>@string/order_status_confirmed</item>
+        <item>@string/order_status_processing</item>
+        <item>@string/order_status_delivered</item>
+        <item>@string/order_status_cancelled</item>
+    </string-array>
+
+    <!-- Department spinner -->
+    <string-array name="dept_labels">
+        <item>@string/filter_all_dept</item>
+        <item>@string/dept_sales</item>
+        <item>@string/dept_service</item>
+        <item>@string/dept_admin</item>
+        <item>@string/dept_finance</item>
+        <item>@string/dept_marketing</item>
+    </string-array>
+
+    <!-- Rating spinner -->
+    <string-array name="rating_labels">
+        <item>@string/filter_all_stars</item>
+        <item>1 ★</item>
+        <item>2 ★★</item>
+        <item>3 ★★★</item>
+        <item>4 ★★★★</item>
+        <item>5 ★★★★★</item>
+    </string-array>
+
+    <!-- Sort spinner -->
+    <string-array name="sort_labels">
+        <item>@string/sort_newest</item>
+        <item>@string/sort_oldest</item>
+        <item>@string/sort_rating_high</item>
+        <item>@string/sort_rating_low</item>
+    </string-array>
+</resources>

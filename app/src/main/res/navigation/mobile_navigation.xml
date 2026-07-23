@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/mobile_navigation"
+    app:startDestination="@+id/navigation_dashboard">
+
+    <fragment
+        android:id="@+id/navigation_dashboard"
+        android:name="com.example.finalproject.ui.dashboard.DashboardFragment"
+        android:label="@string/title_dashboard"
+        tools:layout="@layout/fragment_dashboard" />
+
+    <fragment
+        android:id="@+id/navigation_home"
+        android:name="com.example.finalproject.ui.home.HomeFragment"
+        android:label="@string/title_home"
+        tools:layout="@layout/fragment_home" />
+
+    <fragment
+        android:id="@+id/navigation_notifications"
+        android:name="com.example.finalproject.ui.notifications.NotificationsFragment"
+        android:label="@string/title_notifications"
+        tools:layout="@layout/fragment_notifications" />
+
+    <fragment
+        android:id="@+id/navigation_customers"
+        android:name="com.example.finalproject.ui.customers.CustomersFragment"
+        android:label="@string/title_customers"
+        tools:layout="@layout/fragment_customers" />
+
+    <fragment
+        android:id="@+id/navigation_employees"
+        android:name="com.example.finalproject.ui.employees.EmployeesFragment"
+        android:label="@string/title_employees"
+        tools:layout="@layout/fragment_employees" />
+
+    <fragment
+        android:id="@+id/navigation_reviews"
+        android:name="com.example.finalproject.ui.reviews.ReviewsFragment"
+        android:label="@string/title_reviews"
+        tools:layout="@layout/fragment_reviews">
+        <action
+            android:id="@+id/action_reviews_to_review_detail"
+            app:destination="@+id/navigation_review_detail" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/navigation_review_detail"
+        android:name="com.example.finalproject.ui.reviews.ReviewDetailFragment"
+        android:label="Chi tiết đánh giá"
+        tools:layout="@layout/fragment_review_detail" />
+
+</navigation>
